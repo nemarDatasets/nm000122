@@ -24,6 +24,7 @@
 	},
 	"Description": "Event annotations for ssvep task (east, north, south, west).",
 	"StimulusPresentation": {
+		"SoftwareName": "Lab Streaming Layer (LSL), MATLAB, Psychophysics Toolbox",
 		"StimulusType": "single-flicker spatially coded",
 		"StimulusModalities": [
 			"visual"
