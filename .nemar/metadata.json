@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chen2017 – Single-flicker online SSVEP BCI dataset",
-  "description": "This dataset contains 32-channel EEG recorded with a BioSemi ActiveTwo system from 12 healthy participants using a single-flicker, spatially coded SSVEP brain-computer interface for spatial navigation. A single 15 Hz flickering square is shown at the screen center, and four non-flickering targets lie at the cardinal directions. Gaze direction produces distinct spatial topographies of the SSVEP response. Two sessions per subject are included: a structured training calibration session and an online adaptive BCI game session.",
-  "methods_description": "EEG was recorded at 32 channels with a BioSemi ActiveTwo system (CMS/DRL reference, biosemi32 montage). Session 0 (training) comprised 2 runs of 100 trials each (about 3.5 s per trial) recorded at 2048 Hz in XDF files. Session 1 (online) comprised variable-length trials from roughly 16 game rounds per subject, recorded at 512 Hz in MAT files. Participants gazed at one of four targets (north, east, west, south) while a single 15 Hz flicker was presented.",
+  "description": "This dataset contains 32-channel EEG recorded with a BioSemi ActiveTwo system from 12 healthy participants performing a single-flicker, spatially coded SSVEP brain-computer interface task for spatial navigation. A single 15 Hz flickering square is shown at the screen center, and the user gazes at one of four non-flickering targets (north, east, west, south). Each target produces a distinct spatial topography of the SSVEP response. Two sessions are provided per subject: a structured training calibration session and an online adaptive game session.",
+  "methods_description": "EEG was recorded from 12 healthy participants with a 32-channel BioSemi ActiveTwo system (CMS/DRL reference). The training session (2048 Hz, XDF files) comprised 2 runs of 100 trials each, about 3.5 s per trial. The online session (512 Hz, MAT files) consisted of variable-length trials from roughly 16 adaptive BCI game rounds per subject. Visual feedback was provided during online use.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,11 +33,6 @@
     },
     {
       "term": "online BCI"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
   "related_identifiers": [
@@ -84,18 +79,20 @@
     "eeg"
   ],
   "sizes": [
-    "10.89 GB (230 files)"
+    "16.32 GB (302 files)"
   ],
   "formats": [
+    ".eeg",
     ".html",
     ".json",
     ".mat",
     ".md",
-    ".set",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".xdf",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "c0cd78cfa4fc21ba3769227b9eb3091498a27fe403dedcebe0ca4d02548641f0"
+  "source_hash": "ec55f7ed8a6c823362ef83c759de6a0dd2019f2c7013f3f8db2665e9780b5f92"
 }
